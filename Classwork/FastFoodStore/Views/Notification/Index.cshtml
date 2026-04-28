@@ -1,0 +1,107 @@
+﻿@{
+    ViewData["Title"] = "Notifications - FastFood";
+}
+
+<div class="flex flex-col md:flex-row gap-xl w-full max-w-7xl mx-auto">
+    <aside class="w-full md:w-64 shrink-0 space-y-4">
+        <h2 class="font-title-lg text-title-lg text-on-background mb-6 px-2">Categories</h2>
+        <nav class="flex flex-col gap-2">
+            <a class="flex items-center justify-between px-4 py-3 bg-primary-container/10 text-primary-container rounded-xl font-title-md text-title-md transition-all" href="#">
+                <div class="flex items-center gap-3">
+                    <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">inbox</span>
+                    All Notifications
+                </div>
+                <span class="bg-primary-container text-white text-xs font-bold px-2 py-0.5 rounded-full">3</span>
+            </a>
+
+            <a asp-controller="Order" asp-action="Index" class="flex items-center justify-between px-4 py-3 text-on-surface-variant hover:bg-surface-container-high rounded-xl font-title-md text-title-md transition-all">
+                <div class="flex items-center gap-3">
+                    <span class="material-symbols-outlined">shopping_bag</span>
+                    Orders
+                </div>
+                <span class="bg-surface-variant text-on-surface-variant text-xs font-bold px-2 py-0.5 rounded-full">2</span>
+            </a>
+
+            <a asp-controller="Account" asp-action="Index" class="flex items-center justify-between px-4 py-3 text-on-surface-variant hover:bg-surface-container-high rounded-xl font-title-md text-title-md transition-all">
+                <div class="flex items-center gap-3">
+                    <span class="material-symbols-outlined">account_circle</span>
+                    Account
+                </div>
+            </a>
+        </nav>
+    </aside>
+
+    <div class="flex-grow max-w-3xl">
+
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between mb-8 gap-4 border-b border-surface-variant pb-6">
+            <h1 class="font-headline-lg text-headline-lg text-on-background">Notifications</h1>
+            <button class="text-primary-container hover:text-primary font-label-lg text-label-lg flex items-center gap-2 transition-colors self-start sm:self-auto px-4 py-2 rounded-lg hover:bg-primary-container/5">
+                <span class="material-symbols-outlined text-sm">done_all</span>
+                Mark all as read
+            </button>
+        </div>
+
+        <div class="space-y-md">
+
+            <div class="group bg-white rounded-[24px] p-5 shadow-soft hover:shadow-hover border border-surface-container-highest transition-all relative overflow-hidden flex gap-5">
+                <div class="absolute left-0 top-0 bottom-0 w-1 bg-primary-container"></div>
+                <div class="w-12 h-12 rounded-full bg-primary-container/10 text-primary-container flex items-center justify-center shrink-0">
+                    <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">delivery_dining</span>
+                </div>
+                <div class="flex-grow pr-8">
+                    <div class="flex justify-between items-start mb-1">
+                        <h3 class="font-title-md text-title-md text-on-background">Order Out for Delivery</h3>
+                        <span class="font-label-sm text-label-sm text-primary-container whitespace-nowrap ml-4">2m ago</span>
+                    </div>
+                    <p class="font-body-md text-body-md text-on-surface-variant">Your order #CD-84729 is out for delivery! 🛵 Track your driver on the map.</p>
+                </div>
+                <button class="absolute top-5 right-5 text-on-surface-variant/40 hover:text-error opacity-0 group-hover:opacity-100 transition-opacity p-1">
+                    <span class="material-symbols-outlined text-xl">close</span>
+                </button>
+            </div>
+
+            <div class="group bg-white rounded-[24px] p-5 shadow-soft hover:shadow-hover border border-surface-container-highest transition-all relative overflow-hidden flex gap-5">
+                <div class="absolute left-0 top-0 bottom-0 w-1 bg-primary-container"></div>
+                <div class="w-12 h-12 rounded-full bg-secondary-container/20 text-secondary-container flex items-center justify-center shrink-0">
+                    <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">local_offer</span>
+                </div>
+               
+
+           
+                <div class="flex-grow pr-8">
+                    <div class="flex justify-between items-start mb-1">
+                        <h3 class="font-title-md text-title-md text-on-background">New Login Detected</h3>
+                        <span class="font-label-sm text-label-sm text-primary-container whitespace-nowrap ml-4">5h ago</span>
+                    </div>
+                    <p class="font-body-md text-body-md text-on-surface-variant">New login detected from a Chrome browser on Windows. If this wasn't you, secure your account.</p>
+                </div>
+                <button class="absolute top-5 right-5 text-on-surface-variant/40 hover:text-error opacity-0 group-hover:opacity-100 transition-opacity p-1">
+                    <span class="material-symbols-outlined text-xl">close</span>
+                </button>
+            </div>
+
+            <div class="flex items-center py-4">
+                <div class="flex-grow h-px bg-surface-variant"></div>
+                <span class="px-4 font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Earlier</span>
+                <div class="flex-grow h-px bg-surface-variant"></div>
+            </div>
+
+            <div class="group bg-surface rounded-[24px] p-5 border border-surface-container-highest transition-all relative overflow-hidden flex gap-5 opacity-75 hover:opacity-100">
+                <div class="w-12 h-12 rounded-full bg-surface-variant text-tertiary flex items-center justify-center shrink-0">
+                    <span class="material-symbols-outlined">check_circle</span>
+                </div>
+                <div class="flex-grow pr-8">
+                    <div class="flex justify-between items-start mb-1">
+                        <h3 class="font-title-md text-title-md text-on-background">Order Delivered</h3>
+                        <span class="font-label-sm text-label-sm text-on-surface-variant whitespace-nowrap ml-4">Yesterday</span>
+                    </div>
+                    <p class="font-body-md text-body-md text-on-surface-variant">Order #CD-84610 has been delivered. Enjoy your meal! Rate your experience.</p>
+                </div>
+                <button class="absolute top-5 right-5 text-on-surface-variant/40 hover:text-error opacity-0 group-hover:opacity-100 transition-opacity p-1">
+                    <span class="material-symbols-outlined text-xl">close</span>
+                </button>
+            </div>
+
+        </div>
+    </div>
+</div>

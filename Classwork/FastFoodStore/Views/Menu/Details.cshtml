@@ -1,0 +1,74 @@
+﻿@{
+    ViewData["Title"] = "Double Deluxe Burger - CraveDash";
+}
+
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-xl">
+
+    <div class="lg:col-span-7">
+        <div class="rounded-[24px] overflow-hidden bg-surface-container shadow-[0_4px_12px_rgba(255,87,34,0.04)] relative">
+            <div class="absolute top-md right-md bg-white/90 backdrop-blur-sm px-sm py-xs rounded-full flex items-center gap-xs shadow-sm z-10 text-on-surface">
+                <span class="material-symbols-outlined text-[#FFC107] text-[20px]" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+                <span class="font-label-lg text-label-lg font-bold">4.8</span>
+                <span class="font-label-sm text-label-sm text-on-surface-variant">(124)</span>
+            </div>
+            <img alt="Mumbai Iconic VadaPav" class="w-full h-[400px] lg:h-[600px] object-cover" src="~/Images/wadaPav.jpg" />
+        </div>
+    </div>
+
+    <div class="lg:col-span-5 flex flex-col">
+        <div class="mb-lg">
+            <h1 class="font-headline-lg text-headline-lg text-on-surface mb-xs tracking-tight">Mumbai Iconic Vada Pav</h1>
+            <div class="font-display-lg text-display-lg text-primary">25.99₹</div>
+            <p class="font-body-lg text-body-lg text-on-surface-variant mt-md">
+                Two quarter-pound 100% Angus beef patties, double thick-cut cheddar, fresh crisp lettuce, ripe tomatoes, red onions, and our signature Crave sauce on a toasted brioche bun.
+            </p>
+        </div>
+
+        <div class="mb-xl">
+           
+        </div>
+
+        <div class="mb-xl flex-grow">
+            <h3 class="font-title-lg text-title-lg text-on-surface mb-md">Extras</h3>
+            <div class="flex flex-col gap-sm bg-surface rounded-[16px] p-md border border-surface-variant">
+                <label class="flex items-center justify-between p-sm hover:bg-surface-container-low rounded-lg cursor-pointer transition-colors">
+                    <div class="flex items-center gap-md">
+                        <input checked="" class="w-6 h-6 rounded-DEFAULT border-2 border-outline text-primary-container focus:ring-primary bg-surface-container-lowest" type="checkbox" />
+                        <span class="font-body-lg text-body-lg text-on-surface">Cheese</span>
+                    </div>
+                    <span class="font-body-md text-body-md text-on-surface-variant">+10.5₹</span>
+                </label>
+                <hr class="border-surface-variant mx-sm" />
+
+                <label class="flex items-center justify-between p-sm hover:bg-surface-container-low rounded-lg cursor-pointer transition-colors">
+                    <div class="flex items-center gap-md">
+                        <input class="w-6 h-6 rounded-DEFAULT border-2 border-outline text-primary-container focus:ring-primary bg-surface-container-lowest" type="checkbox" />
+                        <span class="font-body-lg text-body-lg text-on-surface">Extra Pav</span>
+                    </div>
+                    <span class="font-body-md text-body-md text-on-surface-variant">+10.00₹</span>
+                </label>
+                <hr class="border-surface-variant mx-sm" />
+
+                
+            </div>
+        </div>
+
+        <div class="fixed bottom-0 left-0 w-full bg-surface-container-lowest px-margin-mobile py-md shadow-[0_-4px_20px_rgba(0,0,0,0.08)] z-40 md:static md:w-auto md:bg-transparent md:p-0 md:shadow-none md:mt-auto border-t border-surface-variant md:border-none flex flex-row gap-md items-center justify-between md:justify-start">
+
+            <div class="flex items-center bg-surface-container-low rounded-full p-1 border border-surface-variant">
+                <button class="w-12 h-12 rounded-full flex items-center justify-center text-primary bg-surface-container hover:bg-primary-fixed transition-colors focus:outline-none">
+                    <span class="material-symbols-outlined" data-icon="remove">remove</span>
+                </button>
+                <span class="font-title-lg text-title-lg text-on-surface w-10 text-center">1</span>
+                <button class="w-12 h-12 rounded-full flex items-center justify-center text-primary bg-primary-fixed hover:bg-primary-fixed-dim transition-colors focus:outline-none">
+                    <span class="material-symbols-outlined" data-icon="add">add</span>
+                </button>
+            </div>
+
+            <a asp-controller="Order" asp-controller="Index"class="flex-grow md:flex-grow-0 bg-primary-container text-white px-8 h-14 rounded-full font-title-md text-title-md hover:bg-[#E64A19] transition-colors flex items-center justify-center gap-2 shadow-[0_8px_20px_rgba(255,87,34,0.2)] focus:outline-none focus:ring-4 focus:ring-primary-fixed">
+                <span class="material-symbols-outlined" data-icon="shopping_bag">shopping_bag</span>
+                Add to Order • 35.99₹
+            </a>
+        </div>
+    </div>
+</div>

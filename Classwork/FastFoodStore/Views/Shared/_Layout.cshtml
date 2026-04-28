@@ -1,0 +1,137 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - FastFoodStore</title>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet" />
+
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,800&display=swap" rel="stylesheet" />
+
+    <style>
+        /* Material Symbols Base Class */
+        .material-symbols-outlined {
+            font-family: 'Material Symbols Outlined';
+            font-weight: normal;
+            font-style: normal;
+            font-size: 24px;
+            line-height: 1;
+            letter-spacing: normal;
+            text-transform: none;
+            display: inline-block;
+            white-space: nowrap;
+            word-wrap: normal;
+            direction: ltr;
+            -webkit-font-feature-settings: 'liga';
+            -webkit-font-smoothing: antialiased;
+        }
+    </style>
+
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container-low": "#f3f3f3",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-variant": "#e2e2e2",
+                        "primary-container": "#ff5722",
+                        "on-primary": "#ffffff",
+                        "on-surface": "#1a1c1c",
+                        "on-surface-variant": "#5b4039",
+                        "primary-fixed": "#ffdbd1",
+                        "on-primary-fixed": "#3b0900",
+                        "secondary-container": "#fdc003",
+                        "on-secondary-container": "#6c5000",
+                        "background": "#f9f9f9",
+                        "on-background": "#1a1c1c"
+                    },
+                    "spacing": {
+                        "lg": "24px",
+                        "margin-mobile": "16px",
+                        "margin-desktop": "32px",
+                        "xs": "4px",
+                        "gutter": "16px",
+                        "md": "16px",
+                        "base": "8px",
+                        "xl": "32px",
+                        "sm": "12px"
+                    },
+                    "fontFamily": {
+                        "headline-lg": ["Plus Jakarta Sans"],
+                        "body-lg": ["Plus Jakarta Sans"],
+                        "body-md": ["Plus Jakarta Sans"],
+                        "title-md": ["Plus Jakarta Sans"],
+                        "label-sm": ["Plus Jakarta Sans"],
+                        "title-lg": ["Plus Jakarta Sans"],
+                        "display-lg": ["Plus Jakarta Sans"],
+                        "label-lg": ["Plus Jakarta Sans"],
+                        "headline-md": ["Plus Jakarta Sans"]
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+    <body class="bg-background text-on-background min-h-screen flex flex-col font-['Plus_Jakarta_Sans']">
+
+        <header class="sticky top-0 w-full z-50 backdrop-blur-md bg-white/95 dark:bg-zinc-900/95 border-b border-zinc-100 dark:border-zinc-800 shadow-sm shadow-orange-900/5">
+            <div class="flex justify-between items-center px-6 h-20 max-w-screen-2xl mx-auto">
+
+                <div class="text-2xl font-black text-orange-600 dark:text-orange-500 uppercase italic">
+                <a asp-controller="Home" asp-action="Index">
+                    FastFood
+                </a>
+            </div>
+
+                <nav class="hidden md:flex gap-6 items-center">
+                    <a asp-controller="Home" asp-action="Index" class="font-['Plus_Jakarta_Sans'] text-sm font-semibold tracking-tight text-orange-600 dark:text-orange-500 border-b-2 border-orange-600 pb-1 active:scale-95 duration-200">Menu</a>
+
+                <a asp-controller="Order" asp-action="Index"  class="font-['Plus_Jakarta_Sans'] text-sm font-semibold tracking-tight text-zinc-600 dark:text-zinc-400 hover:text-orange-500 hover:bg-orange-50 dark:hover:bg-orange-900/20 rounded-lg px-3 py-2 transition-all active:scale-95 duration-200">Orders</a>
+                <a asp-controller="Account" asp-action="Index" class="font-['Plus_Jakarta_Sans'] text-sm font-semibold tracking-tight text-zinc-600 dark:text-zinc-400 hover:text-orange-500 hover:bg-orange-50 dark:hover:bg-orange-900/20 rounded-lg px-3 py-2 transition-all active:scale-95 duration-200">Account</a>
+                </nav>
+
+                <div class="flex items-center gap-4 text-orange-600 dark:text-orange-500">
+                <a asp-controller="Cart" asp-action="Index" aria-label="shopping_basket" class="hover:bg-orange-50 dark:hover:bg-orange-900/20 rounded-lg p-2 transition-all active:scale-95 duration-200">
+                        <span class="material-symbols-outlined" data-icon="shopping_basket" style="font-variation-settings: 'FILL' 1;">shopping_basket</span>
+                    </a>
+                <a asp-controller="Notification" asp-action="Index" class="p-2 hover:bg-orange-50 dark:hover:bg-orange-900/20 rounded-full transition-all active:scale-95 duration-200 relative inline-flex items-center justify-center">
+                    <span class="material-symbols-outlined">notifications</span>
+                    <span class="absolute top-1 right-1 w-2.5 h-2.5 bg-error rounded-full border-2 border-white dark:border-zinc-900"></span>
+                </a>
+                </div>
+            </div>
+        </header>
+
+        <main role="main" class="flex-grow w-full max-w-screen-2xl mx-auto px-margin-mobile md:px-margin-desktop py-xl flex flex-col gap-xl">
+
+            @* This is where the content of your specific pages (like Index.cshtml) will be injected *@
+            @RenderBody()
+
+        </main>
+    <footer class="w-full py-12 px-6 mt-24 bg-zinc-900 dark:bg-black border-t border-zinc-800">
+        <div class="flex flex-col md:flex-row justify-between items-center max-w-7xl mx-auto gap-8 md:gap-0">
+            <div  class="text-xl font-black text-white">
+                <a asp-controller="Home" asp-action="Index">FASTFOOD</a>
+            </div>
+
+            <div class="flex flex-wrap justify-center gap-6">
+                <a class="font-['Plus_Jakarta_Sans'] text-sm text-zinc-400 hover:text-white transition-colors" href="#">Privacy Policy</a>
+                <a class="font-['Plus_Jakarta_Sans'] text-sm text-zinc-400 hover:text-white transition-colors" href="#">Terms of Service</a>
+                <a class="font-['Plus_Jakarta_Sans'] text-sm text-zinc-400 hover:text-white transition-colors" href="#">Contact Us</a>
+                <a class="font-['Plus_Jakarta_Sans'] text-sm text-zinc-400 hover:text-white transition-colors" href="#">Become a Partner</a>
+            </div>
+
+            <div class="font-['Plus_Jakarta_Sans'] text-sm text-zinc-400">
+                © 2026 CraveDash. Stay Hungry.
+            </div>
+        </div>
+    </footer>
+        @await RenderSectionAsync("Scripts", required: false)
+    </body>
+</html>

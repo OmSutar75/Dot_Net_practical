@@ -1,0 +1,161 @@
+﻿@{
+    ViewData["Title"] = "Your Basket - FastFood";
+}
+
+<div class="mb-lg flex items-center justify-between">
+    <h1 class="font-headline-lg text-headline-lg text-on-surface">Your Basket</h1>
+    <button class="text-primary-container font-label-lg text-label-lg flex items-center gap-xs hover:text-primary transition-colors">
+        <span class="material-symbols-outlined text-[20px]">delete</span>
+        Clear all
+    </button>
+</div>
+
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-xl items-start">
+
+    <div class="lg:col-span-8 flex flex-col gap-md">
+
+        <div class="bg-surface-container-lowest rounded-[24px] p-md flex flex-col sm:flex-row gap-lg items-start sm:items-center shadow-[0_4px_12px_rgba(255,87,34,0.04)] hover:shadow-[0_8px_20px_rgba(255,87,34,0.08)] transition-shadow duration-300">
+            <div class="w-full sm:w-[140px] h-[140px] shrink-0 rounded-xl overflow-hidden bg-surface-container">
+                <img alt="Double Smashburger" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBz6VHRAe0D52n-qxLYS_Xg6Jn0rIzByE27NVgl_imkxKZ8AGvH2vfH7hv32AD8ftroMcD4s9gI9WopsakDO2xnAvyyk_BrPHi8hTvr_hwRQnv2bbLXESO4W8foSh1Y8luyMacLupSJmsxzydPqCPAN7oA4afxCbCdBsHar0UXrLGm61R0DPYMke1bLGv8lHs-q6UQeEs60UkpHN281VtHRXTard_uarTgiv9qJ8Bhram7mi7-W1_seWG2Wb2R0zDQsInDEuO2STvs" />
+            </div>
+            <div class="flex-grow flex flex-col justify-between h-full w-full">
+                <div class="flex justify-between items-start mb-xs">
+                    <div>
+                        <h3 class="font-title-lg text-title-lg text-on-surface">Double Smashburger</h3>
+                        <p class="font-body-md text-body-md text-on-surface-variant mt-1">Caramelized onions, house sauce, brioche</p>
+                    </div>
+                    <button aria-label="Remove item" class="text-outline hover:text-error transition-colors p-1">
+                        <span class="material-symbols-outlined">close</span>
+                    </button>
+                </div>
+                <div class="flex justify-between items-end mt-auto pt-sm">
+                    <span class="font-headline-md text-headline-md text-primary">$12.99</span>
+                    <div class="flex items-center bg-surface-container rounded-full p-1 border border-surface-variant">
+                        <button class="w-8 h-8 rounded-full flex items-center justify-center text-primary-container hover:bg-surface-container-highest transition-colors active:scale-95">
+                            <span class="material-symbols-outlined text-[20px]">remove</span>
+                        </button>
+                        <span class="font-title-md text-title-md text-on-surface w-8 text-center">2</span>
+                        <button class="w-8 h-8 rounded-full flex items-center justify-center text-primary-container hover:bg-surface-container-highest transition-colors active:scale-95">
+                            <span class="material-symbols-outlined text-[20px]">add</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="bg-surface-container-lowest rounded-[24px] p-md flex flex-col sm:flex-row gap-lg items-start sm:items-center shadow-[0_4px_12px_rgba(255,87,34,0.04)] hover:shadow-[0_8px_20px_rgba(255,87,34,0.08)] transition-shadow duration-300">
+            <div class="w-full sm:w-[140px] h-[140px] shrink-0 rounded-xl overflow-hidden bg-surface-container">
+                <img alt="Truffle Parmesan Fries" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDitjfM7mEger-Ay6oCEuBTYo2jFzSh4jIybPjr_Whso76CFetHEItLueeYGpld9FGPt-AAsHU5cPALdpIX9f56r9vA_bl0bbucumZvcb7UWBEn2Q3BBr6dQbKu6jEE2HSkTWCAoj7ldh9jG31xTz6m066Mj6kVLPm8aXjoch3Rl5VQE0PB6dx8OfwpDRasHpbGkAEYPuFJvKyaBVYX7-WhoG-4KgckS7D9ayl0OktoN1UWzlhFIeIMomJPn_nnbSNQ5Fm1H9ngW94" />
+            </div>
+            <div class="flex-grow flex flex-col justify-between h-full w-full">
+                <div class="flex justify-between items-start mb-xs">
+                    <div>
+                        <h3 class="font-title-lg text-title-lg text-on-surface">Truffle Parmesan Fries</h3>
+                        <p class="font-body-md text-body-md text-on-surface-variant mt-1">Crispy shoestring fries, white truffle oil, parsley</p>
+                    </div>
+                    <button aria-label="Remove item" class="text-outline hover:text-error transition-colors p-1">
+                        <span class="material-symbols-outlined">close</span>
+                    </button>
+                </div>
+                <div class="flex justify-between items-end mt-auto pt-sm">
+                    <span class="font-headline-md text-headline-md text-primary">$6.50</span>
+                    <div class="flex items-center bg-surface-container rounded-full p-1 border border-surface-variant">
+                        <button class="w-8 h-8 rounded-full flex items-center justify-center text-primary-container hover:bg-surface-container-highest transition-colors active:scale-95">
+                            <span class="material-symbols-outlined text-[20px]">remove</span>
+                        </button>
+                        <span class="font-title-md text-title-md text-on-surface w-8 text-center">1</span>
+                        <button class="w-8 h-8 rounded-full flex items-center justify-center text-primary-container hover:bg-surface-container-highest transition-colors active:scale-95">
+                            <span class="material-symbols-outlined text-[20px]">add</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="bg-surface-container-lowest rounded-[24px] p-md flex flex-col sm:flex-row gap-lg items-start sm:items-center shadow-[0_4px_12px_rgba(255,87,34,0.04)] hover:shadow-[0_8px_20px_rgba(255,87,34,0.08)] transition-shadow duration-300">
+            <div class="w-full sm:w-[140px] h-[140px] shrink-0 rounded-xl overflow-hidden bg-surface-container">
+                <img alt="Spiced Mango Lemonade" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCdgjdKKDfFR7S_zUPhB-ob6iF8KEQMN1QfpQ-DkzzAfNXMtGdLOZJvEVGYxnR7ocI4k4VxxVFpFl3Ge8i1o2uywe9qM-Ldxo9pQU0FDb2QkAHGxCYdwLOg5hH3a1_stT5SWTBn0QqMiSx96GqKWSAxR8WDAj7e378EZ0Q1JIEcIkeYqBbwcJcDpfCCYW-JeBBISkbvsDvyOX955mHRfMUWMIL1VMtvyDfCQ7I9YubHyjtUcOnz5OCOntp2si6zzsHoc8Jq_s9qu5A" />
+            </div>
+            <div class="flex-grow flex flex-col justify-between h-full w-full">
+                <div class="flex justify-between items-start mb-xs">
+                    <div>
+                        <h3 class="font-title-lg text-title-lg text-on-surface">Spiced Mango Lemonade</h3>
+                        <p class="font-body-md text-body-md text-on-surface-variant mt-1">Fresh mango puree, squeezed lemon, hint of tajin</p>
+                    </div>
+                    <button aria-label="Remove item" class="text-outline hover:text-error transition-colors p-1">
+                        <span class="material-symbols-outlined">close</span>
+                    </button>
+                </div>
+                <div class="flex justify-between items-end mt-auto pt-sm">
+                    <span class="font-headline-md text-headline-md text-primary">$4.50</span>
+                    <div class="flex items-center bg-surface-container rounded-full p-1 border border-surface-variant">
+                        <button class="w-8 h-8 rounded-full flex items-center justify-center text-primary-container hover:bg-surface-container-highest transition-colors active:scale-95">
+                            <span class="material-symbols-outlined text-[20px]">remove</span>
+                        </button>
+                        <span class="font-title-md text-title-md text-on-surface w-8 text-center">2</span>
+                        <button class="w-8 h-8 rounded-full flex items-center justify-center text-primary-container hover:bg-surface-container-highest transition-colors active:scale-95">
+                            <span class="material-symbols-outlined text-[20px]">add</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <a asp-controller="Home" asp-action="Index" class="w-full py-md border-2 border-dashed border-surface-variant rounded-xl text-primary-container font-title-md text-title-md hover:bg-primary-fixed hover:border-primary-container transition-all flex items-center justify-center gap-xs cursor-pointer">
+            <span class="material-symbols-outlined">add_circle</span>
+            Add more items from Menu
+        </a>
+    </div>
+
+    <div class="lg:col-span-4 sticky top-32 h-fit">
+        <div class="bg-surface-container-lowest/80 backdrop-blur-xl rounded-[24px] p-lg shadow-[0_8px_32px_rgba(176,47,0,0.06)] border border-surface-variant/50 flex flex-col gap-md relative overflow-hidden">
+            <div class="absolute -top-10 -right-10 w-32 h-32 bg-primary-fixed rounded-full blur-3xl opacity-50 pointer-events-none"></div>
+
+            <h2 class="font-title-lg text-title-lg text-on-surface flex items-center gap-sm">
+                <span class="material-symbols-outlined text-primary-container" style="font-variation-settings: 'FILL' 1;">receipt_long</span>
+                Order Summary
+            </h2>
+
+            <div class="flex flex-col gap-sm mt-xs">
+                <div class="flex justify-between items-center font-body-lg text-body-lg text-on-surface">
+                    <span>Subtotal</span>
+                    <span class="font-title-md">$41.48</span>
+                </div>
+                <div class="flex justify-between items-center font-body-lg text-body-lg text-on-surface">
+                    <span class="flex items-center gap-xs text-on-surface-variant">
+                        Delivery Fee
+                        <span class="material-symbols-outlined text-[16px] cursor-help" title="Standard delivery rate based on distance">info</span>
+                    </span>
+                    <span class="font-title-md">$4.99</span>
+                </div>
+                <div class="flex justify-between items-center font-body-lg text-body-lg text-on-surface text-on-surface-variant">
+                    <span>Taxes & Fees</span>
+                    <span class="font-title-md">$3.50</span>
+                </div>
+            </div>
+
+            <div class="mt-xs">
+                <div class="relative">
+                    <input class="w-full bg-surface-container rounded-xl py-3 pl-4 pr-12 text-on-surface placeholder:text-outline font-body-md border-none focus:ring-2 focus:ring-primary-container transition-all" placeholder="Add a promo code" type="text" />
+                    <button class="absolute right-2 top-1/2 -translate-y-1/2 text-primary-container font-label-lg text-label-lg px-2 hover:text-primary">Apply</button>
+                </div>
+            </div>
+
+            <div class="h-px w-full bg-surface-variant my-xs"></div>
+
+            <div class="flex justify-between items-end mb-sm">
+                <span class="font-title-lg text-title-lg text-on-surface">Total</span>
+                <span class="font-display-lg text-display-lg text-primary leading-none">$49.97</span>
+            </div>
+
+            <button class="w-full bg-primary-container text-on-primary rounded-xl py-4 font-title-lg text-title-lg flex items-center justify-center gap-sm hover:bg-primary transition-colors shadow-[0_4px_12px_rgba(255,87,34,0.3)] active:scale-[0.98]">
+                Proceed to Checkout
+                <span class="material-symbols-outlined">arrow_forward</span>
+            </button>
+            <p class="text-center font-label-sm text-label-sm text-outline mt-xs flex items-center justify-center gap-1">
+                <span class="material-symbols-outlined text-[14px]">lock</span>
+                Secure checkout via CraveDash
+            </p>
+        </div>
+    </div>
+</div>

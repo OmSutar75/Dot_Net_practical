@@ -1,0 +1,71 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}
+<html>
+    <body>
+    <div class="max-w-3xl mx-auto w-full flex flex-col gap-md">
+        <h1 class="font-headline-md text-headline-md text-on-surface mb-sm">My Account</h1>
+
+        <div class="bg-surface-container-lowest rounded-[24px] p-lg flex flex-col sm:flex-row items-start sm:items-center gap-md border border-surface-variant/30 shadow-sm shadow-primary/5">
+
+            <div class="w-20 h-20 shrink-0 bg-primary-fixed text-on-primary-fixed rounded-full flex items-center justify-center">
+                <span class="material-symbols-outlined text-[40px]">person</span>
+            </div>
+
+            <div class="flex-grow">
+                <h2 class="font-title-lg text-title-lg text-on-surface">Om Sutar</h2>
+                <p class="font-body-md text-body-md text-on-surface-variant">hackeromsutar@gmail.com</p>
+                <p class="font-body-md text-body-md text-on-surface-variant mt-1 px-2 py-0.5 inline-block bg-surface-container-low rounded-md text-xs">Customer</p>
+            </div>
+
+            <a asp-controller="Account" asp-action="EditProfile" class="bg-surface-container text-on-surface px-md py-sm rounded-full font-label-md hover:bg-surface-variant transition-colors w-full sm:w-auto mt-4 sm:mt-0">
+                Edit Profile
+            </a>
+        </div>
+
+        <div class="bg-surface-container-lowest rounded-[24px] overflow-hidden border border-surface-variant/30 shadow-sm shadow-primary/5 flex flex-col mt-sm">
+
+            <a href="#" class="flex items-center justify-between p-lg hover:bg-surface-container-low transition-colors border-b border-surface-variant/50 group">
+                <div class="flex items-center gap-md">
+                    <span class="material-symbols-outlined text-primary-container group-hover:scale-110 transition-transform">receipt_long</span>
+                    <span class="font-title-md text-on-surface">Order History</span>
+                </div>
+                <span class="material-symbols-outlined text-on-surface-variant">chevron_right</span>
+            </a>
+
+            <a href="#" class="flex items-center justify-between p-lg hover:bg-surface-container-low transition-colors border-b border-surface-variant/50 group">
+                <div class="flex items-center gap-md">
+                    <span class="material-symbols-outlined text-primary-container group-hover:scale-110 transition-transform">location_on</span>
+                    <span class="font-title-md text-on-surface">Saved Addresses</span>
+                </div>
+                <span class="material-symbols-outlined text-on-surface-variant">chevron_right</span>
+            </a>
+
+            <a href="#" class="flex items-center justify-between p-lg hover:bg-surface-container-low transition-colors border-b border-surface-variant/50 group">
+                <div class="flex items-center gap-md">
+                    <span class="material-symbols-outlined text-primary-container group-hover:scale-110 transition-transform">credit_card</span>
+                    <span class="font-title-md text-on-surface">Payment Methods</span>
+                </div>
+                <span class="material-symbols-outlined text-on-surface-variant">chevron_right</span>
+            </a>
+
+            <a href="#" class="flex items-center justify-between p-lg hover:bg-surface-container-low transition-colors group">
+                <div class="flex items-center gap-md">
+                    <span class="material-symbols-outlined text-primary-container group-hover:scale-110 transition-transform">settings</span>
+                    <span class="font-title-md text-on-surface">Account Settings & Security</span>
+                </div>
+                <span class="material-symbols-outlined text-on-surface-variant">chevron_right</span>
+            </a>
+        </div>
+
+        <div class="mt-md flex justify-start">
+            <button class="w-full sm:w-auto flex items-center justify-center gap-xs bg-error-container text-on-error-container px-lg py-md rounded-full font-label-lg hover:bg-error hover:text-on-error transition-all shadow-sm">
+                <span class="material-symbols-outlined text-[20px]">logout</span>
+                Sign Out
+            </button>
+        </div>
+    </div>
+    </body>
+</html>

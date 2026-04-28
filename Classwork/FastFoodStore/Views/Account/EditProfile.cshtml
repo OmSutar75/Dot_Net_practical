@@ -1,0 +1,119 @@
+﻿@{
+    ViewData["Title"] = "Edit Profile - FastFood";
+}
+
+<div class="max-w-7xl mx-auto flex flex-col md:flex-row gap-xl px-6 py-12">
+
+    <aside class="w-full md:w-64 shrink-0 flex flex-col gap-2">
+        <h2 class="font-title-lg text-on-surface mb-4 px-4">Account Settings</h2>
+
+        <a asp-controller="Account" asp-action="EditProfile" class="flex items-center gap-3 bg-primary-container text-on-primary-container rounded-xl px-4 py-3 shadow-md shadow-primary-container/20 font-title-md transition-transform hover:translate-x-1 cursor-pointer active:opacity-80">
+            <span class="material-symbols-outlined" data-icon="person" style="font-variation-settings: 'FILL' 1;">person</span>
+            Edit Profile
+        </a>
+
+        <a href="#" class="flex items-center gap-3 text-on-surface-variant hover:bg-surface-container-high rounded-xl px-4 py-3 font-title-md transition-transform hover:translate-x-1 cursor-pointer active:opacity-80">
+            <span class="material-symbols-outlined" data-icon="home_pin">home_pin</span>
+            Saved Addresses
+        </a>
+
+        <a href="#" class="flex items-center gap-3 text-on-surface-variant hover:bg-surface-container-high rounded-xl px-4 py-3 font-title-md transition-transform hover:translate-x-1 cursor-pointer active:opacity-80">
+            <span class="material-symbols-outlined" data-icon="payment">payment</span>
+            Payment Methods
+        </a>
+
+        <a asp-controller="Notification" asp-action="Index" class="flex items-center gap-3 text-on-surface-variant hover:bg-surface-container-high rounded-xl px-4 py-3 font-title-md transition-transform hover:translate-x-1 cursor-pointer active:opacity-80">
+            <span class="material-symbols-outlined" data-icon="notifications_active">notifications_active</span>
+            Notification Preferences
+        </a>
+
+        <div class="my-4 border-t border-surface-variant w-full"></div>
+
+        <form asp-controller="Account" asp-action="Logout" method="post" class="w-full">
+            <button type="submit" class="w-full flex items-center gap-3 text-error hover:bg-error-container rounded-xl px-4 py-3 font-title-md transition-transform hover:translate-x-1 cursor-pointer active:opacity-80">
+                <span class="material-symbols-outlined" data-icon="logout">logout</span>
+                Log Out
+            </button>
+        </form>
+    </aside>
+
+    <main class="flex-1 flex flex-col gap-xl">
+
+        <div class="flex flex-col gap-2">
+            <h1 class="font-headline-lg text-on-surface">Edit Profile</h1>
+            <p class="font-body-lg text-on-surface-variant">Update your personal information and security settings.</p>
+        </div>
+
+        <section class="bg-surface-container-lowest rounded-[24px] p-8 shadow-sm shadow-primary-container/5 flex flex-col sm:flex-row items-center gap-8 border border-surface-variant/50">
+            <div class="relative group cursor-pointer">
+                <img alt="Current Profile Picture" class="w-32 h-32 rounded-full object-cover shadow-md group-hover:opacity-80 transition-opacity" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB5Otsbdy6ahFzX2uxyttzK7fM9ZKoWpVBTsoTGLDTDEhNo2Qdpkt6yt9J_JODlBG-tWpY08f4l_G4zRo4xApqMhTxrT8Sy_cRKziEAC5H73OKFiMZwo7e2y_B9l2ZFc6Y9c3kWHVC6H9zLdUatu6p86ijLQJEjEANIwaqinV4Npo-QtsjLny-NsB4YPlrrnG5rOe72YTQmAau_IXbmid-W8ZHkksRnYn6gPU46HPtE-2dlAugJ24b7Xsk-TBCvDX4z1k-t3_bxrBQ" />
+                <div class="absolute inset-0 flex items-center justify-center bg-black/40 rounded-full opacity-0 group-hover:opacity-100 transition-opacity">
+                    <span class="material-symbols-outlined text-white" data-icon="photo_camera" style="font-variation-settings: 'FILL' 1;">photo_camera</span>
+                </div>
+            </div>
+            <div class="flex flex-col gap-4 text-center sm:text-left">
+                <div>
+                    <h3 class="font-title-lg text-on-surface">Profile Picture</h3>
+                    <p class="font-body-sm text-on-surface-variant">JPG, GIF or PNG. Max size of 5MB.</p>
+                </div>
+                <div class="flex gap-4 justify-center sm:justify-start">
+                    <button class="bg-primary-container text-on-primary hover:bg-primary px-6 py-2 rounded-full font-label-lg transition-colors shadow-md shadow-primary-container/20">Upload New</button>
+                    <button class="text-error hover:bg-error-container px-6 py-2 rounded-full font-label-lg transition-colors border border-error">Remove</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="bg-surface-container-lowest rounded-[24px] p-8 shadow-sm shadow-primary-container/5 border border-surface-variant/50">
+            <h3 class="font-title-lg text-on-surface mb-6 border-b border-surface-variant pb-4">Personal Information</h3>
+            <form asp-controller="Account" asp-action="EditProfile" method="post" class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+                <div class="flex flex-col gap-2">
+                    <label class="font-label-lg text-on-surface-variant" for="firstName">First Name</label>
+                    <input name="firstName" class="bg-surface-container rounded-xl border-none focus:ring-2 focus:ring-primary-container p-4 font-body-lg text-on-surface placeholder-on-surface-variant/50 transition-all" id="firstName" type="text" value="Alex" />
+                </div>
+
+                <div class="flex flex-col gap-2">
+                    <label class="font-label-lg text-on-surface-variant" for="lastName">Last Name</label>
+                    <input name="lastName" class="bg-surface-container rounded-xl border-none focus:ring-2 focus:ring-primary-container p-4 font-body-lg text-on-surface placeholder-on-surface-variant/50 transition-all" id="lastName" type="text" value="Johnson" />
+                </div>
+
+                <div class="flex flex-col gap-2 md:col-span-2">
+                    <label class="font-label-lg text-on-surface-variant" for="email">Email Address</label>
+                    <input name="email" class="bg-surface-container rounded-xl border-none focus:ring-2 focus:ring-primary-container p-4 font-body-lg text-on-surface placeholder-on-surface-variant/50 transition-all" id="email" type="email" value="alex.johnson@example.com" />
+                </div>
+
+                <div class="flex flex-col gap-2 md:col-span-2">
+                    <label class="font-label-lg text-on-surface-variant" for="phone">Phone Number</label>
+                    <input name="phone" class="bg-surface-container rounded-xl border-none focus:ring-2 focus:ring-primary-container p-4 font-body-lg text-on-surface placeholder-on-surface-variant/50 transition-all" id="phone" type="tel" value="+1 (555) 123-4567" />
+                </div>
+
+                <div class="md:col-span-2 flex justify-end mt-4">
+                    <button type="submit" class="bg-primary-container text-on-primary hover:bg-primary px-8 py-3 rounded-full font-title-md transition-all shadow-md shadow-primary-container/20 active:scale-95">
+                        Save Changes
+                    </button>
+                </div>
+            </form>
+        </section>
+
+        <section class="bg-surface-container-lowest rounded-[24px] p-8 shadow-sm shadow-primary-container/5 border border-surface-variant/50">
+            <h3 class="font-title-lg text-on-surface mb-6 border-b border-surface-variant pb-4">Security</h3>
+
+            <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4 bg-surface-container-low p-6 rounded-xl">
+                <div class="flex flex-col gap-1">
+                    <h4 class="font-title-md text-on-surface">Password</h4>
+                    <p class="font-body-md text-on-surface-variant">Last changed 3 months ago</p>
+                </div>
+                <button class="bg-surface-container-highest text-on-surface hover:bg-surface-dim px-6 py-2 rounded-full font-label-lg transition-colors border border-outline-variant">Update Password</button>
+            </div>
+
+            <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4 bg-surface-container-low p-6 rounded-xl mt-4">
+                <div class="flex flex-col gap-1">
+                    <h4 class="font-title-md text-on-surface">Two-Factor Authentication</h4>
+                    <p class="font-body-md text-on-surface-variant">Add an extra layer of security to your account.</p>
+                </div>
+                <button class="text-primary-container hover:bg-primary-container/10 px-6 py-2 rounded-full font-label-lg transition-colors border border-primary-container">Enable 2FA</button>
+            </div>
+        </section>
+
+    </main>
+</div>

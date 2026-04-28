@@ -1,0 +1,37 @@
+﻿@{
+    ViewData["Title"] = "Order History - FastFood";
+}
+
+<div class="max-w-4xl mx-auto w-full flex flex-col gap-md">
+    <h1 class="font-headline-lg text-on-background mb-sm">Order History</h1>
+
+    <div class="bg-surface-container-lowest rounded-[24px] p-lg flex flex-col sm:flex-row justify-between items-start sm:items-center gap-md border border-surface-variant/30 shadow-sm shadow-primary/5">
+        <div>
+            <h2 class="font-title-lg text-on-background">Order #CD-84729</h2>
+            <p class="font-body-md text-on-surface-variant">Oct 24, 2026 • Burger Joint NYC</p>
+            <div class="mt-2 flex items-center gap-2">
+                <span class="font-label-sm bg-tertiary-fixed text-on-tertiary-fixed-variant px-2 py-1 rounded-md">Delivered</span>
+                <span class="font-title-md text-on-background">$30.94</span>
+            </div>
+        </div>
+
+        <a asp-controller="Order" asp-action="Details" asp-route-id="84729" class="bg-primary-container text-on-primary px-md py-sm rounded-full font-label-md hover:bg-surface-tint transition-colors w-full sm:w-auto text-center mt-4 sm:mt-0 shadow-sm">
+            View Details
+        </a>
+    </div>
+
+    <div class="bg-surface-container-lowest rounded-[24px] p-lg flex flex-col sm:flex-row justify-between items-start sm:items-center gap-md border border-surface-variant/30 shadow-sm shadow-primary/5">
+        <div>
+            <h2 class="font-title-lg text-on-background">Order #CD-84550</h2>
+            <p class="font-body-md text-on-surface-variant">Oct 15, 2026 • Pizza Paradise</p>
+            <div class="mt-2 flex items-center gap-2">
+                <span class="font-label-sm bg-tertiary-fixed text-on-tertiary-fixed-variant px-2 py-1 rounded-md">Delivered</span>
+                <span class="font-title-md text-on-background">$24.50</span>
+            </div>
+        </div>
+
+        <a asp-controller="Order" asp-action="Details" asp-route-id="84550" class="bg-surface-container text-on-surface px-md py-sm rounded-full font-label-md hover:bg-surface-variant transition-colors w-full sm:w-auto text-center mt-4 sm:mt-0">
+            View Details
+        </a>
+    </div>
+</div>

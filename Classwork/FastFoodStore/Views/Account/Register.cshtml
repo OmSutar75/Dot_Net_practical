@@ -1,0 +1,211 @@
+﻿@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+<html class="light" lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Sign Up - FastFood</title>
+
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet" />
+
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-primary-container": "#541200",
+                        "inverse-on-surface": "#f0f1f1",
+                        "on-secondary": "#ffffff",
+                        "error": "#ba1a1a",
+                        "secondary-fixed": "#ffdf9e",
+                        "primary-container": "#ff5722",
+                        "surface": "#f9f9f9",
+                        "on-tertiary-fixed": "#002204",
+                        "on-primary": "#ffffff",
+                        "secondary": "#785900",
+                        "inverse-surface": "#2f3131",
+                        "error-container": "#ffdad6",
+                        "on-tertiary-container": "#003208",
+                        "tertiary": "#006e1c",
+                        "on-surface-variant": "#5b4039",
+                        "on-secondary-fixed": "#261a00",
+                        "on-tertiary-fixed-variant": "#005313",
+                        "on-surface": "#1a1c1c",
+                        "surface-bright": "#f9f9f9",
+                        "primary": "#b02f00",
+                        "tertiary-fixed": "#94f990",
+                        "surface-container-low": "#f3f3f3",
+                        "surface-container-high": "#e8e8e8",
+                        "on-secondary-container": "#6c5000",
+                        "surface-dim": "#dadada",
+                        "primary-fixed-dim": "#ffb5a0",
+                        "outline": "#907067",
+                        "on-tertiary": "#ffffff",
+                        "tertiary-container": "#41a447",
+                        "on-primary-fixed": "#3b0900",
+                        "surface-tint": "#b02f00",
+                        "background": "#f9f9f9",
+                        "secondary-container": "#fdc003",
+                        "on-primary-fixed-variant": "#862200",
+                        "surface-container": "#eeeeee",
+                        "on-error": "#ffffff",
+                        "secondary-fixed-dim": "#fabd00",
+                        "on-background": "#1a1c1c",
+                        "primary-fixed": "#ffdbd1",
+                        "outline-variant": "#e4beb4",
+                        "tertiary-fixed-dim": "#78dc77",
+                        "surface-variant": "#e2e2e2",
+                        "surface-container-lowest": "#ffffff",
+                        "on-secondary-fixed-variant": "#5b4300",
+                        "on-error-container": "#93000a",
+                        "inverse-primary": "#ffb5a0",
+                        "surface-container-highest": "#e2e2e2"
+                    },
+                    "fontFamily": {
+                        "body-md": ["Plus Jakarta Sans"],
+                        "headline-lg": ["Plus Jakarta Sans"],
+                        "body-lg": ["Plus Jakarta Sans"],
+                        "label-lg": ["Plus Jakarta Sans"],
+                        "title-lg": ["Plus Jakarta Sans"],
+                        "label-sm": ["Plus Jakarta Sans"],
+                        "display-lg": ["Plus Jakarta Sans"],
+                        "headline-md": ["Plus Jakarta Sans"],
+                        "title-md": ["Plus Jakarta Sans"]
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-background min-h-screen flex flex-col font-body-md text-body-md text-on-background antialiased selection:bg-primary-container selection:text-on-primary-container">
+
+    <header class="bg-white/95 sticky top-0 w-full z-50 backdrop-blur-md border-b border-zinc-100 shadow-sm shadow-orange-900/5">
+        <div class="flex justify-between items-center px-6 h-20 max-w-screen-2xl mx-auto">
+            <a href="/" class="text-2xl font-black text-orange-600 uppercase italic">
+                FastFood
+            </a>
+
+            <nav class="hidden md:flex gap-2">
+                <a asp-controller="Menu" asp-action="Index" class="text-zinc-600 hover:text-orange-500 hover:bg-orange-50 rounded-lg px-3 py-2 transition-all font-['Plus_Jakarta_Sans'] text-sm font-semibold tracking-tight">Menu</a>
+                <a asp-controller="Order" asp-action="Index" class="text-zinc-600 hover:text-orange-500 hover:bg-orange-50 rounded-lg px-3 py-2 transition-all font-['Plus_Jakarta_Sans'] text-sm font-semibold tracking-tight">Orders</a>
+                <a asp-controller="Account" asp-action="Index" class="text-zinc-600 hover:text-orange-500 hover:bg-orange-50 rounded-lg px-3 py-2 transition-all font-['Plus_Jakarta_Sans'] text-sm font-semibold tracking-tight">Account</a>
+            </nav>
+
+            <div class="flex items-center gap-4 text-orange-600">
+                <a asp-controller="Cart" asp-action="Index" class="hover:bg-orange-50 rounded-full p-2 transition-all active:scale-95 duration-200">
+                    <span class="material-symbols-outlined" data-icon="shopping_basket">shopping_basket</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main class="flex-1 flex flex-col md:flex-row w-full max-w-[1600px] mx-auto bg-surface-lowest">
+
+        <section class="hidden md:flex md:w-1/2 relative bg-surface-container overflow-hidden items-end p-12 lg:p-24">
+            <img alt="Clean, modern lifestyle imagery" class="absolute inset-0 w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCZBSuF8VsWGp2ojeBdiE4aWNBzQ3jjQAmmxZ-ZOHMFhAN68oevgPcD1ghGxeFr59vpfBY3HwRKiVMzroRUg68LrPMJvmyKDYZhOokTiP5RT7RwdwJXF_nliqGmT1IVob76mnBZzzIQ8SB46JI9ye_9QU9Ul0vNQNMsHp0TeTURpV281ZMZuCWF9KEFikMwFVoHtOsfCQlWbaTLV9CFRilrIXd_pOlgnA-X8XDLz5RnMgbZVkdWugIaYG3bZyQc8lKglltmIOFztkc" />
+            <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+            <div class="relative z-10 text-white max-w-lg">
+                <h2 class="font-display-lg text-display-lg text-white mb-4 drop-shadow-md">Stay Hungry. <br /> Eat Fresh.</h2>
+                <p class="font-title-lg text-title-lg text-white/90 drop-shadow-sm">Join the fastest growing community of food lovers and get your cravings delivered in minutes.</p>
+            </div>
+        </section>
+
+        <section class="w-full md:w-1/2 flex items-center justify-center p-6 md:p-12 lg:p-24 bg-surface">
+            <div class="w-full max-w-md space-y-8">
+                <div class="space-y-2 text-center md:text-left">
+                    <h1 class="font-headline-lg text-headline-lg text-on-surface">Create Your Account</h1>
+                    <p class="font-body-lg text-body-lg text-on-surface-variant">Quick onboarding to start satisfying your cravings.</p>
+                </div>
+
+                <form asp-controller="Account" asp-action="Register" method="post" class="space-y-5">
+                    <div class="space-y-4">
+
+                        <div class="flex flex-col gap-1.5">
+                            <label class="font-label-lg text-label-lg text-on-surface" for="fullName">Full Name</label>
+                            <input name="fullName" class="w-full rounded-xl border border-outline bg-surface-container-lowest px-4 py-3 font-body-lg text-body-lg text-on-surface placeholder:text-outline-variant focus:border-primary-container focus:outline-none focus:ring-2 focus:ring-primary-container/20 transition-all shadow-sm shadow-black/5" id="fullName" placeholder="John Doe" type="text" required />
+                        </div>
+
+                        <div class="flex flex-col gap-1.5">
+                            <label class="font-label-lg text-label-lg text-on-surface" for="email">Email Address</label>
+                            <input name="email" class="w-full rounded-xl border border-outline bg-surface-container-lowest px-4 py-3 font-body-lg text-body-lg text-on-surface placeholder:text-outline-variant focus:border-primary-container focus:outline-none focus:ring-2 focus:ring-primary-container/20 transition-all shadow-sm shadow-black/5" id="email" placeholder="john@example.com" type="email" required />
+                        </div>
+
+                        <div class="flex flex-col gap-1.5">
+                            <label class="font-label-lg text-label-lg text-on-surface" for="password">Password</label>
+                            <input name="password" class="w-full rounded-xl border border-outline bg-surface-container-lowest px-4 py-3 font-body-lg text-body-lg text-on-surface placeholder:text-outline-variant focus:border-primary-container focus:outline-none focus:ring-2 focus:ring-primary-container/20 transition-all shadow-sm shadow-black/5" id="password" placeholder="••••••••" type="password" required />
+                        </div>
+
+                        <div class="flex flex-col gap-1.5">
+                            <label class="font-label-lg text-label-lg text-on-surface" for="confirmPassword">Confirm Password</label>
+                            <input name="confirmPassword" class="w-full rounded-xl border border-outline bg-surface-container-lowest px-4 py-3 font-body-lg text-body-lg text-on-surface placeholder:text-outline-variant focus:border-primary-container focus:outline-none focus:ring-2 focus:ring-primary-container/20 transition-all shadow-sm shadow-black/5" id="confirmPassword" placeholder="••••••••" type="password" required />
+                        </div>
+                    </div>
+
+                    <div class="flex items-start gap-3 pt-2">
+                        <div class="flex h-6 items-center">
+                            <input class="h-5 w-5 rounded border-outline text-primary-container focus:ring-primary-container bg-surface-container-lowest transition-colors cursor-pointer" id="terms" type="checkbox" required />
+                        </div>
+                        <label class="font-body-md text-body-md text-on-surface-variant cursor-pointer pt-0.5" for="terms">
+                            I agree to the <a class="text-primary-container hover:underline font-medium" href="#">Terms of Service</a> & <a class="text-primary-container hover:underline font-medium" href="#">Privacy Policy</a>.
+                        </label>
+                    </div>
+
+                    <div class="pt-4">
+                        <button type="submit" class="w-full rounded-full bg-primary-container py-3.5 px-6 font-title-md text-title-md text-on-primary hover:bg-primary transition-colors shadow-[0_4px_12px_rgba(255,87,34,0.2)] hover:shadow-[0_8px_20px_rgba(255,87,34,0.3)] flex items-center justify-center gap-2">
+                            Create Account
+                            <span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span>
+                        </button>
+                    </div>
+                </form>
+
+                <div class="relative flex items-center py-2">
+                    <div class="flex-grow border-t border-outline-variant"></div>
+                    <span class="flex-shrink-0 mx-4 font-body-md text-body-md text-on-surface-variant">or continue with</span>
+                    <div class="flex-grow border-t border-outline-variant"></div>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <button class="flex items-center justify-center gap-3 w-full rounded-xl border border-outline bg-surface-container-lowest py-3 px-4 font-label-lg text-label-lg text-on-surface hover:bg-surface-container-low transition-colors shadow-sm shadow-black/5" type="button">
+                        <img alt="Google" class="w-5 h-5" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCYj54hbbnJFKMaa6auptYZiT6-kAyp7yRJCsBdKyDUTqexNL0yYjR-9LRN22OOkQJJLXmETcahvjEudyPbEyvk2ct36NFzaLHW6CyL1He0wvb7BuHEO2b-FG7lOba7Y9BYNy4VnR14MJOxjQtEw74Mm6G8VZ6GvS6X6-tXqjFoINW7KiAWT_9B81uWaDO-LwfAquhTIgY8MFuL8ibCyEHS09nBmDosvCAnQBPLVul4TGvh34zRBmNyRKn42ZpznGD-pixGGpdzLG4" />
+                        Google
+                    </button>
+                    <button class="flex items-center justify-center gap-3 w-full rounded-xl border border-outline bg-surface-container-lowest py-3 px-4 font-label-lg text-label-lg text-on-surface hover:bg-surface-container-low transition-colors shadow-sm shadow-black/5" type="button">
+                        <img alt="Apple" class="w-5 h-5" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC-_wupYlok7fP3jged53xKD4yRJxFeaveN-ldiRIawBX9Ys7rdeRMTbYLKD4U7aAl-Oukzhv41YlzINR1CNXd0pcbxR2s5lTyg1u9MKAYZyBcF2KGwvUhu70obh9EKvgobBBlkvtd_QPiJcKFyhyCn-N6TnTPbkCybspe9sItVvE_xjB3FftRpaMWyCbQVeI3X6UHdWpWJkZBlQWbbirvHy2PYn_mUif3NkGNA-3_ew4JjN0LblMWZZgIxRqZwQVK_oMCLVMFg9_g" />
+                        Apple
+                    </button>
+                </div>
+
+                <div class="text-center pt-6">
+                    <p class="font-body-md text-body-md text-on-surface-variant">
+                        Already have an account?
+                        <a asp-controller="Account" asp-action="Login" class="text-primary-container font-semibold hover:underline">Sign In</a>
+                    </p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-zinc-900 w-full py-12 px-6 mt-0">
+        <div class="flex flex-col md:flex-row justify-between items-center max-w-7xl mx-auto gap-6 md:gap-0">
+            <div class="text-xl font-black text-white uppercase italic">
+                FastFood
+            </div>
+            <nav class="flex flex-wrap justify-center gap-6">
+                <a class="text-zinc-400 hover:text-white transition-colors font-['Plus_Jakarta_Sans'] text-sm" href="#">Privacy Policy</a>
+                <a class="text-zinc-400 hover:text-white transition-colors font-['Plus_Jakarta_Sans'] text-sm" href="#">Terms of Service</a>
+                <a class="text-zinc-400 hover:text-white transition-colors font-['Plus_Jakarta_Sans'] text-sm" href="#">Contact Us</a>
+            </nav>
+            <div class="text-zinc-400 font-['Plus_Jakarta_Sans'] text-sm">
+                © 2026 FastFood. Stay Hungry.
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

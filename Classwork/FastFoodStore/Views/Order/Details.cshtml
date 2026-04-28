@@ -1,0 +1,112 @@
+﻿@{
+    ViewData["Title"] = "Order Summary - FastFood";
+}
+
+<div class="mb-lg">
+    <a asp-controller="Order" asp-action="Index" class="inline-flex items-center text-primary font-label-lg hover:underline mb-sm">
+        <span class="material-symbols-outlined text-[18px] mr-1">arrow_back</span>
+        Back to Orders
+    </a>
+    <h1 class="font-headline-lg text-on-background">Order #CD-84729</h1>
+    <p class="font-body-md text-on-surface-variant">Placed on Oct 24, 2024 at 1:15 PM</p>
+</div>
+
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-xl">
+
+    <div class="lg:col-span-8 flex flex-col gap-lg">
+
+        <section class="bg-surface-container-lowest rounded-xl shadow-[0_4px_12px_rgba(0,0,0,0.04)] p-lg border border-surface-variant">
+            <div class="flex items-center justify-between border-b border-surface-variant pb-md mb-md">
+                <h2 class="font-headline-md text-on-background">Items Ordered</h2>
+                <span class="font-label-lg text-on-surface-variant bg-surface-container px-3 py-1 rounded-full">2 Items</span>
+            </div>
+
+            <div class="flex flex-col gap-md">
+                <div class="flex items-start gap-md border-b border-surface-variant pb-md last:border-0 last:pb-0">
+                    <img alt="Classic Smashburger" class="w-24 h-24 rounded-lg object-cover flex-shrink-0" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB8d7ux9pE2-ycY0_RslF8sYOb4n2JQyIa9KhEkHdYrbV-fAcuo9kbGpU1Dl_EBfK3fEsaIu0AQswd0MdW2RxuPKrj9N3PvDYv5vPx1BlNj_IH4YZ5aX9nFzsTnMXQuM9hdFGOxvX3wPfL6X3AnxbXgLJ1D5BJybO10b0Iy42I951yb5njjo6pIKFMYDvgpL4nWkE2bdj1tTzURLhfIQvXEAVEZcN2jQd3-hihteGi8Cgn2qz4JFxS15C3Aa0l8a0yS8SDWbQzBMVs" />
+                    <div class="flex-grow">
+                        <div class="flex justify-between items-start mb-xs">
+                            <h3 class="font-title-md text-on-background">Classic Smashburger</h3>
+                            <span class="font-title-md text-on-background">$14.50</span>
+                        </div>
+                        <p class="font-body-md text-on-surface-variant mb-sm">Double beef patty, American cheese, lettuce, tomato, special sauce on a brioche bun.</p>
+                        <div class="flex items-center gap-sm mb-sm">
+                            <span class="font-label-sm text-surface-tint bg-primary-fixed px-2 py-1 rounded-md">Qty: 1</span>
+                            <span class="font-label-sm text-on-surface-variant bg-surface-container px-2 py-1 rounded-md">No onions</span>
+                            <span class="font-label-sm text-on-surface-variant bg-surface-container px-2 py-1 rounded-md">Extra pickles</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex items-start gap-md border-b border-surface-variant pb-md last:border-0 last:pb-0">
+                    <img alt="Truffle Fries" class="w-24 h-24 rounded-lg object-cover flex-shrink-0" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB-8VM3RdBG6YAYZ-SiBP7b6TTiyUtIaZ1Dfov0vFcNZqIPhla07LfCQXFmJcKlqlxvBaMHN7U4kKtFCgrKuEPVH1QQ1Je33KiivIFRelkVU46b_vkxZeIueUzumSjGXP1RoaxPXfro9M_y3m3UaTqxRi3dJKGYLjwR4g_yt9L75BSPYE_S1TcG9D_X-_VisqojNOvo9igE1rY2i_Xk_Wz_OSDWAChXgRjCHvQUyWLvxufD2HF83L9ZLcS06GNqrGwtPhP3pHUjCRA" />
+                    <div class="flex-grow">
+                        <div class="flex justify-between items-start mb-xs">
+                            <h3 class="font-title-md text-on-background">Truffle Fries</h3>
+                            <span class="font-title-md text-on-background">$6.00</span>
+                        </div>
+                        <p class="font-body-md text-on-surface-variant mb-sm">Crispy shoestring fries tossed in white truffle oil and parmesan cheese.</p>
+                        <div class="flex items-center gap-sm mb-sm">
+                            <span class="font-label-sm text-surface-tint bg-primary-fixed px-2 py-1 rounded-md">Qty: 1</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <div class="lg:col-span-4 flex flex-col gap-lg">
+
+        <section class="bg-surface-container-lowest rounded-xl shadow-[0_4px_12px_rgba(0,0,0,0.04)] p-lg border border-surface-variant">
+            <h3 class="font-title-lg text-on-background border-b border-surface-variant pb-md mb-md">Order Summary</h3>
+            <div class="flex items-center gap-md mb-md border-b border-surface-variant pb-md">
+                <img alt="Restaurant" class="w-12 h-12 rounded-lg object-cover" data-alt="Close up of a juicy gourmet burger with melted cheese and fresh lettuce" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBLB0y4g7zHMEqBb6jNeRyJKQmFVCkaDQ7UNqRnyjqY-KSYMnep-Nb677my3NshO8t2FD0NumC-RVSSIS78Dw-ABiBnMB0di1aGkYHo-paN-M9K71gcF7eLH4J8f42fVK0EtdmndDOuRCeN9Jv30skLVuqjQAYjKe5c0kBMNt39vOEZ_aecASKJinJ58p3voTRdXQBEaGb5QdP_3sM-29ahR5jC7W4b4ozG-LGGoiCIAUi0xNmPac0oHknkKeOsWHSNL_nv7mOiDg0" />
+                <div>
+                    <h4 class="font-title-md text-on-background">Burger Joint NYC</h4>
+                    <a class="font-label-sm text-primary hover:underline" href="#">View Menu</a>
+                </div>
+            </div>
+
+            <div class="space-y-sm font-body-md text-on-surface-variant">
+                <div class="flex justify-between">
+                    <span>Subtotal</span>
+                    <span>$20.50</span>
+                </div>
+                <div class="flex justify-between">
+                    <span>Delivery Fee</span>
+                    <span>$2.99</span>
+                </div>
+                <div class="flex justify-between">
+                    <span>Taxes & Fees</span>
+                    <span>$3.45</span>
+                </div>
+                <div class="flex justify-between">
+                    <span>Driver Tip</span>
+                    <span>$4.00</span>
+                </div>
+            </div>
+
+            <div class="flex justify-between items-center mt-md pt-md border-t border-surface-variant">
+                <span class="font-title-lg text-on-background">Total</span>
+                <span class="font-title-lg text-on-background">$30.94</span>
+            </div>
+        </section>
+
+        <section class="bg-surface-container-lowest rounded-xl shadow-[0_4px_12px_rgba(0,0,0,0.04)] p-lg border border-surface-variant">
+            <h3 class="font-title-lg text-on-background mb-md">Delivery Details</h3>
+            <div class="flex gap-md mb-md">
+                <span class="material-symbols-outlined text-on-surface-variant mt-1">location_on</span>
+                <div>
+                    <p class="font-label-lg text-on-background">Home</p>
+                    <p class="font-body-md text-on-surface-variant">123 Main Street, Apt 4B<br />New York, NY 10001</p>
+                    <p class="font-body-md text-on-surface-variant text-sm mt-1 italic">"Please leave at the door, ring bell."</p>
+                </div>
+            </div>
+        </section>
+
+        <button class="w-full bg-transparent text-primary font-label-lg py-3 px-6 rounded-full hover:bg-surface-container-high transition-colors flex items-center justify-center gap-2">
+            <span class="material-symbols-outlined">help</span>
+            Need Help with Order?
+        </button>
+    </div>
+</div>
